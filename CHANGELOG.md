@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.1](https://github.com/grzegorzfranus/ansible-role-apache-tomcat/compare/v1.4.0...v1.4.1) (2026-12-25)
+
+
+### Dependencies
+
+* **deps:** bump raven-actions/actionlint from 2.2.0 to 2.3.0 in the minor-and-patch group ([#69](https://github.com/grzegorzfranus/ansible-role-apache-tomcat/issues/69)) ([4c7260f](https://github.com/grzegorzfranus/ansible-role-apache-tomcat/commit/4c7260ff3c53344463439c903cae79597380fed8))
+
 ## [1.4.0](https://github.com/grzegorzfranus/ansible-role-apache-tomcat/compare/v1.3.0...v1.4.0) (2026-11-25)
 
 
